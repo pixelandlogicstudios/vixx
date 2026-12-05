@@ -62,7 +62,7 @@ export default function Home() {
       <section className="statement" data-reveal aria-label="Introduction">
         <div className="wrap">
           <p>
-            From a wedding tier to a loaf for the table — tell Vixx Cakes what the day calls for.
+            From a wedding tier to a loaf for the table. Tell Vixx Cakes what the day calls for.
           </p>
         </div>
       </section>

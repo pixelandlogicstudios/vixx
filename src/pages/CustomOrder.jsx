@@ -146,7 +146,7 @@ export default function CustomOrder() {
             <div className="form-success" role="status">
               <h2>Your enquiry is ready to send.</h2>
               <p>
-                WhatsApp should have opened with the details filled in. If it did not, use the button below. Sending the message does not confirm an order — Vixx Cakes will reply to discuss it.
+                WhatsApp should have opened with the details filled in. If it did not, use the button below. Sending the message does not confirm an order. Vixx Cakes will reply to discuss it.
               </p>
               {fileName && (
                 <p>
@@ -187,6 +187,7 @@ export default function CustomOrder() {
                   error={errors.phone}
                   value={values.phone}
                   onChange={(value) => update("phone", value)}
+                  type="tel"
                   autoComplete="tel"
                   inputMode="tel"
                   placeholder="02X XXX XXXX"
@@ -278,7 +279,7 @@ export default function CustomOrder() {
                       className="file-input"
                       type="file"
                       accept="image/*"
-                      aria-labelledby="reference-label"
+                      aria-label="Reference image, optional"
                       aria-describedby="reference-hint"
                       onChange={(event) => setFileName(event.target.files?.[0]?.name || "")}
                     />

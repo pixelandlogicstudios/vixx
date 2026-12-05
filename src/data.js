@@ -152,7 +152,7 @@ export const categories = [
     index: "01",
     occasion: "Wedding",
     summary:
-      "Tiered and finished cakes for weddings. Share the date, how many people you are hosting, and the finish you want — smooth icing, flowers, or something quieter.",
+      "Tiered and finished cakes for weddings. Share the date, how many people you are hosting, and the finish you want: smooth icing, flowers, or something quieter.",
     feature: shot("weddingReception"),
     products: [
       {

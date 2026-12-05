@@ -15,9 +15,18 @@
       content="Celebration cakes, wedding cakes, cream cakes, loaf and bundt cakes, and finger foods. Enquire on WhatsApp."
     />
     <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://pixelandlogicstudios.github.io/vixx/" />
     <meta property="og:image" content="https://pixelandlogicstudios.github.io/vixx/images/hero.jpg" />
+    <link rel="canonical" href="https://pixelandlogicstudios.github.io/vixx/" />
     <link rel="icon" href="%BASE_URL%favicon.svg" type="image/svg+xml" />
-    <link rel="preload" as="image" href="%BASE_URL%images/hero.webp" type="image/webp" fetchpriority="high" />
+    <link
+      rel="preload"
+      as="image"
+      type="image/webp"
+      imagesrcset="%BASE_URL%images/hero-sm.webp 800w, %BASE_URL%images/hero.webp 1600w"
+      imagesizes="(max-width: 959px) 100vw, 50vw"
+      fetchpriority="high"
+    />
     <script>
       if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
         document.documentElement.classList.add("motion");
@@ -28,7 +37,10 @@
         "@context": "https://schema.org",
         "@type": "Bakery",
         "name": "Vixx Cakes",
+        "url": "https://pixelandlogicstudios.github.io/vixx/",
+        "image": "https://pixelandlogicstudios.github.io/vixx/images/hero.jpg",
         "telephone": "+233244736998",
+        "areaServed": "Accra",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Accra",
